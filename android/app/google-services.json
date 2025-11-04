@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "273188413280",
+    "project_id": "learning-efdbc",
+    "storage_bucket": "learning-efdbc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:273188413280:android:122ad1e4f3602d64690805",
+        "android_client_info": {
+          "package_name": "com.example.learning"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCiFPEkudffRxL6RyaoyvE6_JB-hPUHbWU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
